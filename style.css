@@ -13,7 +13,8 @@
 }
 
 body{
-  background: linear-gradient(135deg, #357d32, #1bac1b);
+  min-height: 100vh;
+  background: linear-gradient(90deg, #347d35, #18b524) no-repeat
   padding: clamp(1rem, 3vw, 2rem) clamp(1rem, 5vw, 6rem);
 }
 
