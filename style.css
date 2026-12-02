@@ -19,6 +19,13 @@
   /* This part above is AI but i am still learning!*/
 }
 
+@font-face {
+  font-family: 'MCF';
+  src: url('MinecraftRegular-Bmg3.woff2') format('woff2');
+  font-weight: 300 700; /* range instead of a single value */
+  /* This part above is AI but i am still learning!*/
+}
+
 body{
   min-height: 100vh;
   background: linear-gradient(90deg, #347d35, #18b524) no-repeat;
@@ -29,8 +36,8 @@ h1{
   color: rgb(255, 255, 255);
   text-align: center;
   font-size: clamp(2rem, 4vw + 1rem, 4rem);
-  font-family: 'Arima';
-  font-weight: bold;
+  font-family: 'MCF';
+  font-weight: italic;
   text-shadow: 0 0 8px #0008;
   padding: 5px;
 }
@@ -40,7 +47,7 @@ h2{
   text-align: left;
   font-size: clamp(1.5rem, 2.5vw + 1rem, 2.5rem);
   line-height: 1.2;
-  font-family: 'Space Grotesk';
+  font-family: 'Arima';
   font-weight: bold;
   text-shadow: 0 0 8px #0008;
   padding-left: 30px;
