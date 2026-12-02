@@ -26,6 +26,20 @@
   /* This part above is AI but i am still learning!*/
 }
 
+@font-face {
+  font-family: 'JB-Mono';
+  src: url('JetBrainsMonoNerdFont-Light.woff2') format('woff2');
+  font-weight: 300 700; /* range instead of a single value */
+  /* This part above is AI but i am still learning!*/
+}
+
+@font-face {
+  font-family: 'Anek-Latin';
+  src: url('AnekMalayalam-VariableFont_wdth,wght.woff2') format('woff2');
+  font-weight: 300 700; /* range instead of a single value */
+  /* This part above is AI but i am still learning!*/
+}
+
 body{
   min-height: 100vh;
   background: linear-gradient(90deg, #347d35, #18b524) no-repeat;
@@ -56,7 +70,7 @@ h2{
 p{
   color: rgb(255, 255, 255);
   font-size: 21px;
-  font-family: 'Space Grotesk';
+  font-family: 'Anek-Latin';
   font-weight: normal;
   text-shadow: 0 0 8px #0008;
   padding-left: 10px;
@@ -66,6 +80,7 @@ p{
 
 /* CSS */
 .button-52 {
+  font-family: 'JB-Mono';
   font-size: clamp(0.875rem, 0.5vw + 0.75rem, 1.125rem);
   font-weight: 400;
   letter-spacing: 1px;
@@ -116,6 +131,7 @@ p{
 
 /* CSS */
 .button-53 {
+  font-family: 'JB-Mono';
   font-size: clamp(0.875rem, 0.5vw + 0.75rem, 1.125rem);
   font-weight: 400;
   letter-spacing: 1px;
