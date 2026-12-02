@@ -40,6 +40,25 @@
   /* This part above is AI but i am still learning!*/
 }
 
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+.container {
+  width: 100%;
+  max-width: min(72ch, 100%); /* or e.g. 960px / 1100px for wider layouts */
+  margin-inline: auto;
+
+  /* Scales side padding smoothly while respecting phone notches/gestures */
+  padding-inline: clamp(
+    calc(1rem + env(safe-area-inset-left)),
+    5vw,
+    calc(4rem + env(safe-area-inset-right))
+  );
+}
+
 body{
   min-height: 100vh;
   background: linear-gradient(90deg, #347d35, #18b524) no-repeat;
