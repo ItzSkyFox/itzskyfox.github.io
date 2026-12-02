@@ -48,8 +48,9 @@
 
 .container {
   width: 100%;
-  max-width: min(72ch, 100%); /* or e.g. 960px / 1100px for wider layouts */
+  max-width: 1200px; /* Change to 1100px, 1280px, or 85vw to taste */
   margin-inline: auto;
+  padding-inline: clamp(1rem, 4vw, 3rem);
 
   /* Scales side padding smoothly while respecting phone notches/gestures */
   padding-inline: clamp(
