@@ -14,7 +14,7 @@
 
 body{
   min-height: 100vh;
-  background: linear-gradient(90deg, #347d35, #18b524) no-repeat
+  background: linear-gradient(90deg, #347d35, #18b524) no-repeat;
   padding: clamp(1rem, 3vw, 2rem) clamp(1rem, 5vw, 6rem);
 }
 
