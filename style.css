@@ -69,7 +69,9 @@ h2{
 
 p{
   color: rgb(255, 255, 255);
-  font-size: 21px;
+  font-size: clamp(1rem, 0.95rem + 0.25vw, 1.125rem);
+  line-height: 1.6;
+  max-width: 65ch; /* Keeps lines at a readable length */
   font-family: 'Anek-Latin';
   font-weight: normal;
   text-shadow: 0 0 8px #0008;
