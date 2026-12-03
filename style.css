@@ -62,7 +62,7 @@
 
 body{
   min-height: 100vh;
-  background: linear-gradient(90deg, #347d35, #18b524) no-repeat;
+  background: linear-gradient(-50deg, #306431, #0a9c16) no-repeat;
   padding: clamp(1rem, 3vw, 2rem) clamp(1rem, 5vw, 6rem);
 }
 
@@ -247,4 +247,69 @@ background-color:#f137b9  ;
   .button-54 {
     font-size: 1.125rem; /* 18px */
   }
+}
+
+.button-55 {
+  color:black;
+  font-family: 'JB-Mono';
+  font-size: clamp(0.875rem, 0.5vw + 0.75rem, 1.125rem);
+  font-weight: 400;
+  letter-spacing: 1px;
+  border-radius: 50px;
+  padding: 13px 20px 13px;
+  outline: 0;
+  border: 1px solid black;
+  cursor: pointer;
+  position: relative;
+  background-color: rgba(0, 0, 0, 0);
+  user-select: none;
+  -webkit-user-select: none;
+  touch-action: manipulation;
+}
+
+.button-55:after {
+  content: "";
+  background-color:hsl(118, 60%, 40%);
+  width: 100%;  
+  z-index: -1;
+  position: absolute;
+  height: 100%;
+  border-radius: 50px;
+  top: 7px;
+  left: 7px;
+  transition: 0.2s;
+}
+
+.button-55:hover:after {
+  top: 0px;
+  left: 0px;
+}
+
+@media (min-width: 768px) {
+  .button-55 {
+    font-size: 1rem; /* 16px */
+    padding: 0.75em 1.5em;
+  }
+}
+
+@media (min-width: 1024px) {
+  .button-55 {
+    font-size: 1.125rem; /* 18px */
+  }
+}
+
+.image-frame {
+  width: min(100%, 300px);
+  aspect-ratio: 4 / 3;       /* Keeps the frame’s proportions */
+  overflow: hidden;
+  border-radius: 16px;
+  w
+}
+
+.image-frame img {
+  display: block;            /* Avoids the inline-image baseline gap */
+  width: 100%;
+  height: 100%;
+  object-fit: cover;         /* Crop to fit; use contain to show the whole image */
+  object-position: center;   /* Adjust the crop, e.g. center top */
 }
