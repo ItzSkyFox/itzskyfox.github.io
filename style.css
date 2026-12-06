@@ -303,7 +303,6 @@ background-color:#f137b9  ;
   aspect-ratio: 4 / 3;       /* Keeps the frame’s proportions */
   overflow: hidden;
   border-radius: 16px;
-  w
 }
 
 .image-frame img {
