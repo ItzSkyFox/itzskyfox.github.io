@@ -16,3 +16,10 @@ body {
   min-height: 100vh;
   margin: 0;
 }
+
+hr {
+  border: 0;
+  height: 2px;
+  background: #8b4a3a;
+  margin: 1.5rem 0;
+}
