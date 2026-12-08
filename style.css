@@ -1,6 +1,7 @@
 @font-face {
   font-family: 'Space Grotesk';
   src: url('SpaceGroteskVRF.woff2') format('woff2');
+  font-display: swap;
   font-weight: 300 700; /* range instead of a single value */
   /* This part above is AI but i am still learning!*/
 }
@@ -8,6 +9,7 @@
 @font-face {
   font-family: 'Pixelify Sans';
   src: url('PixelifySansVRF.woff2') format('woff2');
+  font-display: swap;
   font-weight: 300 700; /* range instead of a single value */
   /* This part above is AI but i am still learning!*/
 }
@@ -15,6 +17,7 @@
 @font-face {
   font-family: 'Arima';
   src: url('Arima-VariableFont_wght.woff2') format('woff2');
+  font-display: swap;
   font-weight: 300 700; /* range instead of a single value */
   /* This part above is AI but i am still learning!*/
 }
@@ -22,6 +25,7 @@
 @font-face {
   font-family: 'MCF';
   src: url('MinecraftRegular-Bmg3.woff2') format('woff2');
+  font-display: swap;
   font-weight: 300 700; /* range instead of a single value */
   /* This part above is AI but i am still learning!*/
 }
@@ -29,6 +33,7 @@
 @font-face {
   font-family: 'JB-Mono';
   src: url('JetBrainsMonoNerdFont-Light.woff2') format('woff2');
+  font-display: swap;
   font-weight: 300 700; /* range instead of a single value */
   /* This part above is AI but i am still learning!*/
 }
@@ -36,6 +41,7 @@
 @font-face {
   font-family: 'Anek-Latin';
   src: url('AnekMalayalam-VariableFont_wdth,wght.woff2') format('woff2');
+  font-display: swap;
   font-weight: 300 700; /* range instead of a single value */
   /* This part above is AI but i am still learning!*/
 }
@@ -74,6 +80,15 @@ body{
     url('canvas.png') center / cover scroll,
     linear-gradient(135deg, #071b15, #102d20 52%, #173724) scroll;
   padding: clamp(1rem, 3vw, 2rem) clamp(1rem, 5vw, 6rem);
+}
+
+@supports (background-image: image-set(url('canvas.avif') type('image/avif'))) {
+  body {
+    background:
+      linear-gradient(rgba(2, 12, 7, 0.18), rgba(2, 12, 7, 0.22)),
+      image-set(url('canvas.avif') type('image/avif'), url('canvas.png') type('image/png')) center / cover scroll,
+      linear-gradient(135deg, #071b15, #102d20 52%, #173724);
+  }
 }
 
 h1{
